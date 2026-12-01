@@ -1,9 +1,15 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import drHaimiPortrait from "@/assets/dr-haimi-portrait.jpg";
+import drHaimiPortrait from "@/assets/dr-haimi-portrait.jpg.asset.json";
 import drAhladiotisPortrait from "@/assets/dr-ahladiotis-portrait.jpg";
 import sandraBaronePortrait from "@/assets/sandra-barone-portrait.jpg";
+
+const LOVABLE_ASSET_HOST =
+  "https://86813c44-950e-47a0-a04b-b5764be49fcc.lovableproject.com";
+
+const assetUrl = (asset: { url: string }) =>
+  `${LOVABLE_ASSET_HOST}${asset.url}`;
 
 const AboutSection = () => {
   return (
@@ -36,7 +42,7 @@ const AboutSection = () => {
           >
             <div className="aspect-[3/4] overflow-hidden">
               <img
-                src={drHaimiPortrait}
+                src={assetUrl(drHaimiPortrait)}
                 alt="Dr. Eliza Haimi"
                 className="w-full h-full object-cover object-center scale-90"
               />
