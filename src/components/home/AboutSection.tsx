@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import drHaimiPortrait from "@/assets/dr-haimi-portrait.jpg";
+import drHaimiPortrait from "@/assets/dr-haimi-portrait.jpg.asset.json";
 import drAhladiotisPortrait from "@/assets/dr-ahladiotis-portrait.jpg";
 import sandraBaronePortrait from "@/assets/sandra-barone-portrait.jpg";
 
@@ -36,7 +36,7 @@ const AboutSection = () => {
           >
             <div className="aspect-[3/4] overflow-hidden">
               <img
-                src={drHaimiPortrait}
+                src={drHaimiPortrait.url}
                 alt="Dr. Eliza Haimi"
                 className="w-full h-full object-cover object-center scale-90"
               />
