@@ -97,9 +97,9 @@ const Footer = () => {
                   <Phone className="h-4 w-4" />
                   (516) 466-4464
                 </a>
-                <a href="mailto:info@haimidental.com" className="flex items-center gap-3 text-muted-foreground hover:text-gold transition-colors text-sm">
+                <a href="mailto:DrElizaHaimi@gmail.com" className="flex items-center gap-3 text-muted-foreground hover:text-gold transition-colors text-sm">
                   <Mail className="h-4 w-4" />
-                  info@haimidental.com
+                  DrElizaHaimi@gmail.com
                 </a>
                 <div className="flex items-start gap-3 text-muted-foreground text-sm">
                   <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
