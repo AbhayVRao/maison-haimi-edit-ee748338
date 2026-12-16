@@ -5,7 +5,7 @@ import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { MapPin, Phone, Mail, Clock, ArrowRight, ArrowLeft, Check } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, ArrowRight, ArrowLeft, Check, Printer } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { z } from "zod";
@@ -405,11 +405,19 @@ const Concierge = () => {
                   <div>
                     <p className="font-body text-foreground font-medium">Email</p>
                     <a
-                      href="mailto:info@haimidental.com"
+                      href="mailto:DrElizaHaimi@gmail.com"
                       className="font-body text-muted-foreground hover:text-gold transition-colors"
                     >
-                      info@haimidental.com
+                      DrElizaHaimi@gmail.com
                     </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <Printer className="h-5 w-5 text-gold mt-1 flex-shrink-0" />
+                  <div>
+                    <p className="font-body text-foreground font-medium">Fax</p>
+                    <p className="font-body text-muted-foreground">516.570.0260</p>
                   </div>
                 </div>
 
@@ -421,7 +429,8 @@ const Concierge = () => {
                       <p>Monday & Tuesday: 8:00 AM to 5:00 PM</p>
                       <p>Wednesday: 8:00 AM to 1:00 PM</p>
                       <p>Thursday: 8:00 AM to 3:00 PM</p>
-                      <p>Friday to Sunday: Closed</p>
+                      <p>Friday & Saturday: Closed</p>
+                      <p>Sunday: By appointment only</p>
                     </div>
                   </div>
                 </div>
