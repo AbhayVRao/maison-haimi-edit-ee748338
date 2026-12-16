@@ -123,7 +123,7 @@ const Footer = () => {
                     <p>Wednesday: 8:00 AM to 1:00 PM</p>
                     <p>Thursday: 8:00 AM to 3:00 PM</p>
                     <p>Friday & Saturday: Closed</p>
-                    <p>Sunday: By appointment only</p>
+                    <p>Select Sundays: by appointment only</p>
                   </div>
                 </div>
               </div>
