@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { MapPin, Phone, Mail, Clock, Instagram, Facebook } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Instagram, Facebook, Printer } from "lucide-react";
 import haimiWordmark from "@/assets/haimi-wordmark.png";
 import abdsmSeal from "@/assets/abdsm-diplomate-seal.png";
 
@@ -97,9 +97,13 @@ const Footer = () => {
                   <Phone className="h-4 w-4" />
                   (516) 466-4464
                 </a>
-                <a href="mailto:info@haimidental.com" className="flex items-center gap-3 text-muted-foreground hover:text-gold transition-colors text-sm">
+                <div className="flex items-center gap-3 text-muted-foreground text-sm">
+                  <Printer className="h-4 w-4" />
+                  <span>Fax: 516.570.0260</span>
+                </div>
+                <a href="mailto:DrElizaHaimi@gmail.com" className="flex items-center gap-3 text-muted-foreground hover:text-gold transition-colors text-sm">
                   <Mail className="h-4 w-4" />
-                  info@haimidental.com
+                  DrElizaHaimi@gmail.com
                 </a>
                 <div className="flex items-start gap-3 text-muted-foreground text-sm">
                   <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
@@ -118,7 +122,8 @@ const Footer = () => {
                     <p>Monday & Tuesday: 8:00 AM to 5:00 PM</p>
                     <p>Wednesday: 8:00 AM to 1:00 PM</p>
                     <p>Thursday: 8:00 AM to 3:00 PM</p>
-                    <p>Friday to Sunday: Closed</p>
+                    <p>Friday & Saturday: Closed</p>
+                    <p>Select Sundays: by appointment only</p>
                   </div>
                 </div>
               </div>
